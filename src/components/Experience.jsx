@@ -34,10 +34,10 @@ ExperienceCard.propTypes = {
 const Experience = () => {
   const experiences = [
     {
-      title: "Machine Learning Engineer",
+      title: "Data Scientist",
       company: "Weneura FutureTech Pvt Ltd",
-      location: "Delhi, India",
-      duration: "Dec 2023 – Jan 2025",
+      location: "Noida, India",
+      duration: "Jul 2023 – Jan 2025",
       achievements: [
         "Developed and fine-tuned machine learning models, improving prediction accuracy by 15%.",
         "Automated data preprocessing pipelines using Python and SQL, reduced processing time by 30%.",
