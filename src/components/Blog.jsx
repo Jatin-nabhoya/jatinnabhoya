@@ -54,7 +54,7 @@ const Blog = () => {
     {
       title: "Cosine Similarity: The Secret Sauce of Recommendation Systems",
       date: "Feb 25, 2025",
-      description: "Dive deep into the mathematics and implementation of Cosine Similarity, a fundamental concept in recommendation systems and information retrieval. Learn how this powerful metric helps in finding similar items and making accurate recommendations.",
+      description: "How cosine similarity works, the math behind it, and how recommendation systems use it to find similar items. The same idea powers the search step in my RAG projects.",
       tags: ["Machine Learning", "Data Science", "Python", "Recommendation Systems"],
       image: "/images/cosine-similarity.svg",
       readTime: 6,

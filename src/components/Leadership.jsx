@@ -30,8 +30,8 @@ const Leadership = () => {
       year: "2022-2024",
     },
     {
-      role: "SIH 2022 Finalist",
-      organization: "Smart India Hackathon (Govt)",
+      role: "National Finalist, SIH 2022",
+      organization: "Smart India Hackathon (Government of India)",
       year: "2022",
     },
   ];

@@ -41,8 +41,8 @@ const About = () => {
     {
       degree: "Master of Science in Data Science | GPA : 4.00",
       university: "University of New Haven",
-      duration: "Jan 2025 - Present",
-      description: "Mathematics for Data Science, Machine Learning, Statistical Inference & Predictive Analytics"
+      duration: "Jan 2025 - Dec 2026",
+      description: "Machine Learning, Deep Learning, Natural Language Processing, AI in Healthcare, Statistical Inference"
     },
     {
       degree: "Bachelor of Technology in Computer Engineering | GPA : 3.3",
@@ -54,95 +54,68 @@ const About = () => {
 
   const technicalSkills = {
     "🧠 Mathematics & Core Concepts": [
-      "Gradient Descent",
-      "Backpropagation",
+      "Statistics",
       "Linear Algebra",
       "Probability",
-      "Statistics",
       "Optimization",
-      "Calculus",
-      "Statistical Analysis",
-      "Hypothesis Testing (Bootstrap, Permutation)",
-      "Data Validation"
+      "Hypothesis Testing (Bootstrap, Permutation)"
     ],
     "🧑‍💻 Programming & Databases": [
       "Python",
       "SQL",
       "PostgreSQL",
-      "MySQL",
-      "MongoDB",
-      "R"
+      "MySQL"
     ],
     "🤖 Machine Learning & Deep Learning": [
+      "PyTorch",
+      "Scikit-learn",
       "Pandas",
       "NumPy",
-      "SciPy",
-      "Scikit-learn",
-      "PyTorch",
-      "TensorFlow",
-      "PySpark",
-      "torchmetrics",
-      "MLOps Basics",
       "Fine-tuning (PEFT / QLoRA)",
+      "4-bit Quantization",
       "Model Evaluation & Benchmarking"
     ],
     "🗣️ NLP & LLM Engineering": [
+      "RAG (Retrieval-Augmented Generation)",
+      "LLM Evaluation",
       "LangChain",
       "Hugging Face Transformers",
-      "RAG (Retrieval-Augmented Generation)",
       "FAISS",
       "Sentence-Transformers",
       "PubMedBERT",
-      "BitsAndBytes (quantization)",
       "LLMs (Llama-3, Mistral, Phi-3)",
-      "Prompt Engineering",
-      "ROUGE-L",
-      "AI Agents",
-      "LLM Orchestration"
+      "Prompt Engineering"
     ],
     "👁️ Computer Vision": [
+      "Vision-Language Models (LLaVA-Med, BLIP-2, Qwen2.5-VL, GIT, CLIP4Clip)",
+      "Medical Imaging (BioViL-T)",
       "YOLOv7",
       "OpenCV",
       "Albumentations",
-      "Optuna (hyperparameter search)",
-      "Transfer Learning",
-      "Test-Time Augmentation",
-      "Vision-Language Models (CLIP4Clip, GIT, BLIP-2, Qwen2.5-VL)"
+      "Optuna (hyperparameter search)"
     ],
     "📊 Data Visualization & BI": [
       "Power BI",
-      "Tableau",
+      "Amazon QuickSight",
       "Matplotlib",
       "Seaborn",
-      "Dash",
-      "Plotly",
-      "Amazon QuickSight",
-      "Dashboard Reporting"
+      "Plotly"
     ],
     "🌐 Web & API Development": [
       "Django",
-      "Flask",
+      "Django REST Framework",
       "React.js",
-      "RESTful APIs",
-      "Postman",
-      "JWT",
-      "HTML/CSS/JS"
+      "REST APIs",
+      "JWT"
     ],
     "☁️ Cloud & Data Engineering": [
-      "AWS (S3, Lambda, EC2, SageMaker, Glue, Redshift, Athena, QuickSight, Mage.ai)",
-      "Azure (Data Lake Gen2, Databricks, Data Factory, Synapse, Delta Lake, Azure SQL)",
-      "Medallion Architecture (Bronze/Silver/Gold)",
+      "AWS (EC2, Lambda, S3, Glue, Athena)",
+      "Azure (Data Factory, Databricks, Delta Lake)",
+      "PySpark",
       "Apache Airflow",
       "ETL Pipelines",
-      "Data Warehousing",
-      "Parquet",
-      "Git",
-      "GitHub",
-      "Docker",
-      "CI/CD",
-      "GitHub Actions",
-      "Agile/Scrum"
-    ],
+      "Git & GitHub"
+    ]
   };
 
   return (
@@ -158,37 +131,37 @@ const About = () => {
           <div className="text-[#ABB2BF] space-y-4">
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-              I&apos;m Jatin Nabhoya, a <span className="text-[#C778DD] font-semibold">Data Science graduate student</span> and multidisciplinary <span className="text-[#C778DD] font-semibold">ML/AI practitioner</span> who believes data and models only matter when they drive real, measurable decisions.
+              I&apos;m Jatin Nabhoya, an <span className="text-[#C778DD] font-semibold">AI and Machine Learning Engineer</span> who builds AI systems for medical data and tests where they fail.
             </p>
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-              My journey started in India, where I earned a B.Tech in Computer Engineering from RK University and led my team to become a <strong className="text-[#C778DD]">Smart India Hackathon 2022 Finalist</strong>, building a system that verifies scholarship documents automatically.
+              I hold an MS in Data Science from the <span className="text-[#C778DD] font-semibold">University of New Haven (GPA 4.00)</span> and spent a year and a half as a <span className="text-[#C778DD] font-semibold">Data Scientist at Weneura FutureTech</span>, where I put models into production on AWS and automated data pipelines.
             </p>
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-              I&apos;m currently an MS Data Science student at the <span className="text-[#C778DD] font-semibold">University of New Haven (GPA 4.00)</span>, going deeper into Natural Language Processing, Deep Learning, and Statistical Inference — while shipping end-to-end projects that span four connected disciplines:
+              My work covers four areas:
             </p>
             <ul className="pl-6 space-y-3">
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-                <span className="text-[#C778DD] font-semibold">Data Science &amp; Analytics</span> — building predictive models and BI-driven storytelling, from Netflix content-trend forecasting to a 7-category hallucination-taxonomy audit of clinical NLP systems.
+                <span className="text-[#C778DD] font-semibold">LLMs and RAG</span> — our team audited 330 answers from Llama-3, Mistral and Phi-3 to clinical questions. The main failure was refusing to answer, not making things up.
               </li>
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-                <span className="text-[#C778DD] font-semibold">AI / ML Engineering</span> — fine-tuning and evaluating LLMs (Llama-3, Mistral, Phi-3) for retrieval-augmented generation on medical corpora, and training computer-vision models (YOLOv7) with Optuna hyperparameter search and test-time augmentation.
+                <span className="text-[#C778DD] font-semibold">Medical and vision-language AI</span> — we built a retrieval system that made AI-written chest X-ray reports more accurate, and fine-tuned four models to caption videos.
               </li>
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-                <span className="text-[#C778DD] font-semibold">Data Engineering</span> — designing medallion-architecture pipelines (Raw/Bronze → Silver → Gold) on both <span className="font-semibold">AWS</span> (S3, EC2, Glue, Athena, Mage.ai, QuickSight) and <span className="font-semibold">Azure</span> (Data Factory, Databricks/PySpark, Delta Lake, Synapse) to move raw data into analytics-ready gold layers at scale.
+                <span className="text-[#C778DD] font-semibold">Data Engineering</span> — I built data pipelines on AWS (S3, Glue, Athena, Airflow) and Azure (Data Factory, Databricks, Delta Lake).
               </li>
               <li className="relative pl-6">
                 <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-                <span className="text-[#C778DD] font-semibold">Full-Stack Applied ML</span> — shipping production systems end-to-end (Django, React.js, MySQL, AWS Lambda, OCR + NLP pipelines) that solve real institutional problems, like automated document verification for scholarships.
+                <span className="text-[#C778DD] font-semibold">Full-Stack Development</span> — I built web applications with Django and React, including a scholarship verification system that made our team a <span className="text-[#C778DD] font-semibold">Smart India Hackathon 2022 national finalist</span>.
               </li>
             </ul>
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-              I bring a blend of <span className="text-[#C778DD] font-semibold">statistical rigor, cloud/software engineering, and a user-first mindset</span> to every project. Goal: <strong className="text-[#C778DD]">build intelligent, scalable systems that don&apos;t just learn, they lead.</strong>
+              I&apos;m looking for full-time <span className="text-[#C778DD] font-semibold">AI Engineer, Machine Learning Engineer and Data Scientist</span> roles.
             </p>
           </div>
         </div>

@@ -10,11 +10,11 @@ const Home = () => {
           <div className="lg:w-1/2 space-y-6">
             <h1 className="text-4xl lg:text-5xl font-mono">
               I&#39;m Jatin Nabhoya. {' '}
-              <span className="text-[#C778DD]">Data Scientist</span> & {' '}
+              <span className="text-[#C778DD]">AI Engineer</span> & {' '}
               <span className="text-[#C778DD]">Machine Learning Engineer.</span>
             </h1>
             <p className="text-[#ABB2BF]">
-              I build impactful data solutions and scalable machine learning models.
+              I build AI systems for medical data and test where they fail. MS in Data Science, plus 1.5 years as a Data Scientist.
             </p>
 
             <div className="flex flex-wrap gap-4 mt-6">
@@ -60,7 +60,7 @@ const Home = () => {
               <div className="absolute -bottom-6 left-6 right-6 bg-[#282C33] p-2 border border-[#ABB2BF]">
                 <div className="flex items-center gap-2">
                   <div className="w-2 h-2 bg-[#C778DD] rounded-full"></div>
-                  <span className="text-[#C778DD]">Building something meaningful — stay tuned.</span>
+                  <span className="text-[#C778DD]">Open to AI, ML and Data Science roles</span>
                   {/* <span className="text-[#ABB2BF]">Portfolio</span> */}
                 </div>
               </div>

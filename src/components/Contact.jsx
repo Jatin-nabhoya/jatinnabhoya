@@ -31,7 +31,7 @@ const Contact = () => {
           {/* Contact Info */}
           <div>
             <p className="text-[#ABB2BF] mb-8">
-            I&#39;m always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious team. Feel free to reach out.
+            I&#39;m looking for full-time AI Engineer, Machine Learning Engineer and Data Scientist roles, and I&#39;m open to relocating in the US. Email is the fastest way to reach me.
             </p>
             
             <div className="space-y-4">

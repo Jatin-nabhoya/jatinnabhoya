@@ -14,7 +14,7 @@ const Footer = () => {
               <span className="font-mono text-[#ABB2BF]">jvnabhoya.work@gmail.com</span>
             </div>
             <p className="text-[#ABB2BF] max-w-md">
-            I&#39;m Jatin Nabhoya. Data Scientist & Machine Learning Engineer based in United States.
+            I&#39;m Jatin Nabhoya. AI Engineer & Machine Learning Engineer based in the United States.
             </p>
           </div>
 

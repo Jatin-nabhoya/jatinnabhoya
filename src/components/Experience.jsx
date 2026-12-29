@@ -39,10 +39,9 @@ const Experience = () => {
       location: "Noida, India",
       duration: "Jul 2023 – Jan 2025",
       achievements: [
-        "Developed and fine-tuned machine learning models, improving prediction accuracy by 15%.",
-        "Automated data preprocessing pipelines using Python and SQL, reduced processing time by 30%.",
-        "Built interactive dashboards with Power BI to track business KPIs, enabling data-driven decision-making.",
-        "Implemented cloud-based model deployment using AWS, improving system scalability."
+        "Built classification models and put them into production on AWS (EC2 and Lambda), improving prediction accuracy by 15%.",
+        "Automated data cleaning and feature pipelines in Python and SQL over 500K+ records, cutting processing time by 30%.",
+        "Built Power BI dashboards that track 8+ business KPIs for the leadership team."
       ]
     },
   ];

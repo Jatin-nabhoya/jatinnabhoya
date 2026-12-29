@@ -139,7 +139,7 @@
   <g transform="translate(92,612)">
     <text x="0" y="0" font-size="20" fill="#7C8DA3" font-family="'SF Mono','Consolas',monospace" letter-spacing="2">KEY FINDING</text>
     <text x="0" y="46" font-size="34" font-weight="700" fill="#F1F5F9">Over-refusal dominates <tspan fill="#F5A524">(35-55%)</tspan></text>
-    <text x="0" y="86" font-size="34" font-weight="700" fill="#F1F5F9">not fabrication <tspan fill="#2DD4BF">(1.8%)</tspan></text>
+    <text x="0" y="86" font-size="34" font-weight="700" fill="#F1F5F9">not fabrication <tspan fill="#2DD4BF">(1.8% or less)</tspan></text>
 
     <!-- mini bar comparison -->
     <g transform="translate(0,118)">
@@ -153,7 +153,7 @@
   <!-- footer -->
   <g transform="translate(92,824)">
     <line x1="0" y1="-26" x2="900" y2="-26" stroke="#1F2A38" stroke-width="1.5"/>
-    <text x="0" y="6" font-size="22" fill="#AEBED0" font-weight="600">Jatin Nabhoya · Mohit Raiyani</text>
+    <text x="0" y="6" font-size="22" fill="#AEBED0" font-weight="600">Team research project</text>
     <text x="430" y="6" font-size="22" fill="#5E7285">University of New Haven</text>
     <g transform="translate(900,-15)" stroke="#5EEAD4" stroke-width="2" fill="none">
       <rect x="0" y="0" width="17" height="21" rx="2.5"/>
