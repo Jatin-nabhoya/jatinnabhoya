@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
   return (
-    <footer className="mt-32 border-t border-[#ABB2BF]">
+    <footer className="mt-16 border-t border-[#ABB2BF]">
       <div className="max-w-6xl mx-auto px-4 py-8">
         <div className="flex flex-col md:flex-row justify-between items-start gap-8">
           {/* Logo and Info */}
@@ -14,7 +14,7 @@ const Footer = () => {
               <span className="font-mono text-[#ABB2BF]">jvnabhoya.work@gmail.com</span>
             </div>
             <p className="text-[#ABB2BF] max-w-md">
-            I&#39;m Jatin Nabhoya. Data Scientist & Machine Learning Engineer based in United States.
+            I&#39;m Jatin Nabhoya. AI & Machine Learning Engineer based in the United States.
             </p>
           </div>
 

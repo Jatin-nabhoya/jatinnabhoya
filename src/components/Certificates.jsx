@@ -7,6 +7,7 @@ const CertificateCard = ({ title, issuer, issueDate, credentialId, skills, image
       <img 
         src={image} 
         alt={title}
+        loading="lazy"
         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
       />
     </div>
@@ -59,94 +60,49 @@ const Certificates = () => {
   const certificates = [
     {
       title: "Machine Learning Specialization",
-      issuer: "DeepLearning.AI",
-      issueDate: "Mar-2025",
-      credentialId: "8Y1LCFGYFUQN",
-      skills: [
-        "Logistic Regression",
-        "Artificial Neural Networks",
-        "Linear Regression",
-        "Decision Trees",
-        "Recommender Systems"
-      ],
-      image: "/images/Machine Learning Specialization.png",
+      issuer: "DeepLearning.AI and Stanford Online",
+      issueDate: "Mar 2025",
+      image: "/images/cert-ml-specialization.webp",
       verifyLink: "https://www.coursera.org/account/accomplishments/specialization/8Y1LCFGYFUQN"
     },
     {
-      title: "Unsupervised Learning, Recommenders, Reinforcement Learning",
-      issuer: "DeepLearning.AI",
-      issueDate: "Mar-2025",
-      credentialId: "TPO8335MMNKX",
-      skills: [
-        "Artificial Intelligence and Machine Learning (AI/ML)",
-        "Artificial Neural Networks",
-        "Anomaly Detection",
-        "Dimensionality Reduction",
-        "Deep Learning"
-      ],
-      image: "/images/Unsupervised Learning, Recommenders, Reinforcement Learning.png",
-      verifyLink: "https://www.coursera.org/account/accomplishments/verify/TPO8335MMNKX"
-    },
-    {
-      title: "CCNA: Introduction to Networks",
-      issuer: "Cisco",
-      issueDate: "Dec-2022",
-      image: "/images/CISCO.png",
-      verifyLink: "https://www.credly.com/badges/5170d80d-d050-40fb-8b6c-a840b5749bd0/linked_in_profile"
-    },
-    {
-      title: "NPTEL Python for Data Science",
-      issuer: "NPTEL",
-      issueDate: "Feb-2022",
-      skills: [
-        "Microsoft Power BI",
-        "Data Visualization",
-        "Data Science"
-      ],
-      image: "/images/NPTEL.jpeg"
-    },
-    
-    {
-      title: "SIH 2022 Finalist",
-      issuer: "Smart India Hackathon (Govt)",
-      issueDate: "2022",
-      image: "/images/SIH.jpeg",
-      verifyLink: "https://www.linkedin.com/posts/jatin-nabhoya_sih2022-smartindiahackathon2022-pmabrmodiatsih-activity-6978567500753985537-ihYR?utm_source=share&utm_medium=member_desktop&rcm=ACoAADHp1jcBePk9Vfhbnw1HGRVWgLJGwHrbRHg"
+      title: "Python for Data Science",
+      issuer: "NPTEL, IIT Madras",
+      issueDate: "Feb 2022",
+      image: "/images/cert-nptel-python.webp"
     },
     {
       title: "SQL (Intermediate)",
       issuer: "HackerRank",
-      issueDate: "Jul-2022",
-      image: "/images/HR.png",
+      issueDate: "Jul 2022",
+      image: "/images/cert-hackerrank-sql.webp",
       verifyLink: "https://www.hackerrank.com/certificates/1bc6ebb718f4"
-    },
-    {
-      title: "Python (Basic)",
-      issuer: "HackerRank",
-      issueDate: "Jul-2022",
-      image: "/images/python-hr.png",
-      verifyLink: "https://www.hackerrank.com/certificates/68fe4c1f9d46"
-    },
-    {
-      title: "Arch-A-thon",
-      issuer: "Hackathon, RK University",
-      issueDate: "Mar-2022",
-      image: "/images/arch-a-thon.jpeg",
-      verifyLink: "https://www.linkedin.com/posts/jatin-nabhoya_arch-hackathon2022-experience-activity-6910931543679004672-dUpp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADHp1jcBePk9Vfhbnw1HGRVWgLJGwHrbRHg"
     }
   ];
 
   return (
-    <section id="certificates" className="py-20 px-4 md:px-8">
-      <div className="max-w-7xl mx-auto">
+    <section id="certificates" className="py-16 px-4 md:px-8">
+      <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold mb-8">
           <span className="text-[#C778DD]">#</span>certificates
         </h2>
-        <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-4">
           {certificates.map((cert, index) => (
             <CertificateCard key={index} {...cert} />
           ))}
         </div>
+        <p className="text-[#ABB2BF] mt-8">
+          <span className="text-white font-semibold">Article:</span>{' '}
+          <a
+            href="https://medium.com/@jvnabhoya/cosine-similarity-the-secret-sauce-of-recommendation-systems-a1b5a11c236f"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#C778DD] hover:underline"
+          >
+            Cosine Similarity: The Secret Sauce of Recommendation Systems
+          </a>{' '}
+          (Medium, Feb 2025)
+        </p>
       </div>
     </section>
   );

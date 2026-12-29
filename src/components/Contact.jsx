@@ -21,7 +21,7 @@ SocialLink.propTypes = {
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-20 px-4 md:px-8">
+    <section id="contact" className="py-16 px-4 md:px-8">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl font-bold mb-8">
           <span className="text-[#C778DD]">#</span>contact
@@ -31,13 +31,12 @@ const Contact = () => {
           {/* Contact Info */}
           <div>
             <p className="text-[#ABB2BF] mb-8">
-            I&#39;m always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious team. Feel free to reach out.
+            I&#39;m looking for AI Engineer, Machine Learning Engineer and Data Scientist roles. Email is the fastest way to reach me.
             </p>
             
             <div className="space-y-4">
               <h3 className="text-xl font-bold mb-4">Jatin Nabhoya</h3>
               <p className="text-[#ABB2BF]">+1 (203)-507-5295</p>
-              <p className="text-[#ABB2BF]">jvnabhoya.work@gmail.com</p>
               <p className="text-[#ABB2BF] mb-6">New York City Metropolitan Area, USA</p>
 
               <h3 className="text-xl font-bold mb-4">Social Links</h3>

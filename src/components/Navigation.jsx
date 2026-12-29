@@ -3,10 +3,11 @@ import PropTypes from 'prop-types';
 
 const Navigation = ({ onClose }) => {
   return (
-    <div className="fixed inset-0 bg-[#282C33]/80 backdrop-blur-md z-50">
+    <div className="fixed inset-0 bg-[#282C33]/95 backdrop-blur-md z-50">
       <div className="flex justify-end p-4">
         <button
           onClick={onClose}
+          aria-label="Close menu"
           className="text-white hover:text-[#C778DD] transition-colors"
         >
           <svg
@@ -29,23 +30,17 @@ const Navigation = ({ onClose }) => {
         <a href="#home" className="nav-link text-xl" onClick={onClose}>
           <span className="hash-tag">#</span>home
         </a>
-        <a href="#about" className="nav-link text-xl" onClick={onClose}>
-          <span className="hash-tag">#</span>about
+        <a href="#projects" className="nav-link text-xl" onClick={onClose}>
+          <span className="hash-tag">#</span>projects
         </a>
         <a href="#experience" className="nav-link text-xl" onClick={onClose}>
           <span className="hash-tag">#</span>experience
         </a>
-        <a href="#projects" className="nav-link text-xl" onClick={onClose}>
-          <span className="hash-tag">#</span>projects
-        </a>
-        <a href="#blog" className="nav-link text-xl" onClick={onClose}>
-          <span className="hash-tag">#</span>blog
+        <a href="#about" className="nav-link text-xl" onClick={onClose}>
+          <span className="hash-tag">#</span>about
         </a>
         <a href="#certificates" className="nav-link text-xl" onClick={onClose}>
           <span className="hash-tag">#</span>certificates
-        </a>
-        <a href="#leadership" className="nav-link text-xl" onClick={onClose}>
-          <span className="hash-tag">#</span>leadership
         </a>
         <a href="#contact" className="nav-link text-xl" onClick={onClose}>
           <span className="hash-tag">#</span>contact
