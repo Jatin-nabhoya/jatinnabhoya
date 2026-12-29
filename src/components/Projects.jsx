@@ -114,7 +114,7 @@ const Projects = () => {
         "Qwen2.5-VL"
       ],
       description: [
-        "Fine-tuned and benchmarked 4 vision-language models (CLIP4Clip, GIT, BLIP-2, Qwen2.5-VL) for video captioning on the MSVD, MSR-VTT, and VATEX datasets.",
+        "Built with a team. We fine-tuned and benchmarked 4 vision-language models (CLIP4Clip, GIT, BLIP-2, Qwen2.5-VL) for video captioning on the MSVD, MSR-VTT, and VATEX datasets.",
         "Used QLoRA 4-bit fine-tuning to train the 3B-parameter Qwen2.5-VL on a single 16 GB T4 GPU under tight compute limits.",
         "Designed SG-RQF, a retrieval-augmented Q-Former, and benchmarked it against all baselines on BLEU-4, METEOR, ROUGE-L, and CIDEr.",
         "Confirmed that score differences between models were statistically significant using paired bootstrap and permutation tests."
@@ -154,11 +154,10 @@ const Projects = () => {
       liveDemo: "https://tournament-management-system-beta.vercel.app/"
     },
     {
-      title: "Clinical AI Agent for RAG Hallucination Auditing — Multi-LLM hallucination detection on medical retrieval-augmented generation",
-      duration: "march-2026",
+      title: "Clinical RAG Hallucination Audit — Comparing how three open-source LLMs fail on clinical questions",
+      duration: "apr-2026 – may-2026",
       tech: [
         "Python",
-        "AI Agents",
         "RAG",
         "LangChain",
         "Hugging Face Transformers",
@@ -166,23 +165,21 @@ const Projects = () => {
         "PubMedBERT",
         "Sentence-Transformers",
         "4-bit Quantization (BitsAndBytes)",
-        "Ollama",
-        "RAGAS",
         "ROUGE-L",
         "Llama-3",
         "Mistral",
-        "Phi-3",
-        "Docker"
+        "Phi-3"
       ],
       description: [
-        "Built an end-to-end AI agent that autonomously retrieves biomedical documents (PubMed Central, FDA drug labels, CDC, WHO, MedlinePlus), routes tiered queries through three open-source LLMs (Llama-3-8B, Mistral-7B, Phi-3-mini), evaluates their responses, and generates structured audit reports with no manual intervention per run.",
-        "Retrieval layer: 110 open-access medical documents across 7 domains, cleaned and chunked into 2,753 chunks (512-token windows, domain rebalancing from a 57:1 skew), embedded with S-PubMedBERT-MS-MARCO plus a general-purpose baseline for ablation, and indexed in FAISS with exact cosine similarity.",
-        "All three models run through an identical, strictly grounded RAG pipeline under matched 4-bit NF4 quantization and greedy decoding to eliminate confounders; the agent is containerized with Docker as modular retrieval, inference, and evaluation stages.",
-        "Hand-built a 110-question benchmark across answerable / partial / ambiguous / unanswerable tiers, scored with a hallucination taxonomy (fabrication, factual drift, omission, confident uncertainty, over-refusal, and more), RAGAS faithfulness and context use with and without retrieval, ROUGE-L, and bootstrap 95% CIs.",
-        "Key finding: over-refusal dominated every model (35–55%) while fabrication stayed ≤1.8%. Safety-tuned open-source LLMs err toward excessive caution — a utility failure, not a safety one.",
-        "Mistral-7B was the most clinically reliable at 52.7% overall correctness — best calibration, refusing 27/29 unanswerable questions while still engaging with 22/30 answerable ones.",
-        "Phi-3-mini answers from memory, not evidence: its context-overlap score (0.199) was ~3× lower than peers, meaning it uses retrieved context as a topic hint rather than a grounding source.",
-        "Root-cause analysis traced Llama-3's over-refusals to retriever mismatch, not the model itself. Results written up as a conference-style paper: 'Auditing Hallucination in Clinical RAG: A Comparative Study of Three Open-Source LLMs' — Jatin Nabhoya & Mohit Raiyani, University of New Haven."
+        "Team research project with a paper: 'Auditing Hallucination in Clinical Retrieval-Augmented Generation (RAG): A Comparative Study of Three Open-Source LLMs'.",
+        "Goal: find out how open-source language models fail when they answer clinical questions from retrieved documents.",
+        "Built a RAG pipeline over 110 open-access documents from PubMed Central, CDC, WHO, and MedlinePlus: 2,753 chunks, PubMedBERT embeddings, and FAISS search.",
+        "Ran Llama-3-8B, Mistral-7B, and Phi-3-mini on 110 purpose-built questions in four tiers (answerable, partial, ambiguous, unanswerable), with the same prompt and 4-bit quantization.",
+        "Labeled all 330 responses with a seven-category taxonomy and measured ROUGE-L and context overlap with bootstrap 95% confidence intervals.",
+        "Over-refusal was the main failure (35–55% of responses). Fabrication was 1.8% or less.",
+        "Mistral-7B was the most reliable, with 52.7% of responses correct. It refused 27 of 29 unanswerable questions and answered 22 of 30 answerable ones.",
+        "Phi-3-mini relied least on the retrieved documents (context overlap 0.199, against 0.483 and 0.567 for the other two).",
+        "Limitation: the models were not tested without retrieval, so the study does not show whether RAG reduces hallucination."
       ],
       image: "/images/clinical-rag-cover.svg",
       sourceCode: "https://github.com/Jatin-nabhoya/clinical-rag-audit",
@@ -204,7 +201,7 @@ const Projects = () => {
         "scikit-learn"
       ],
       description: [
-        "Built an end-to-end detection pipeline on a self-collected 203-image dataset across five gym equipment classes (dumbbell, barbell, kettlebell, resistance band, pull-up bar), split 162/20/21 train/val/test with augmentation (flips, color jitter, mosaic).",
+        "Built with a team. We made an end-to-end detection pipeline on a 203-image dataset we collected ourselves across five gym equipment classes (dumbbell, barbell, kettlebell, resistance band, pull-up bar), split 162/20/21 train/val/test with augmentation (flips, color jitter, mosaic).",
         "Established a domain-gap baseline using COCO-pretrained YOLOv7 with no fine-tuning (0.0005 mAP@0.5 — effectively blind), then lifted performance to ~0.45 mAP@0.5 through a two-phase staged strategy: freeze backbone + warm up detection head first, then unfreeze all layers for full end-to-end fine-tuning (50 epochs, early stopping at patience 15).",
         "Ran a 30-trial Optuna hyperparameter search over learning rate, weight decay, batch size, and augmentation strength, plus test-time augmentation at evaluation — wrote a custom PyTorch training loop instead of the stock YOLOv7 trainer for full control over the freeze/unfreeze schedule.",
         "Detection performance: COCO baseline 0.0005 → frozen-head fine-tuning ~0.20 → full fine-tuning ~0.45 mAP@0.5. Documented with training curves and a confusion matrix in a full project report (docs/report.pdf in repo)."
@@ -298,7 +295,7 @@ const Projects = () => {
         // "Designed an interactive dashboard in React.js for real-time tracking of application status and document validation results.",
         // "Used statistical analysis to identify patterns in fraudulent applications, helping policymakers enhance verification strategies."
         
-        "Created a web application to streamline scholarship application and document submission processes, utilizing a DigiLocker API for secure document management.",  
+        "Built with my Smart India Hackathon team. We created a web application to streamline scholarship application and document submission processes, utilizing a DigiLocker API for secure document management.",  
         "Implemented with ReactJS for frontend interactivity, Django for backend logic, and MySQL for database management. Utilized AWS services including AWS Translator for multilingual support and AWS S3 for scalable storage solutions.",
         "Automated scholarship status notifications via email service integration.",
         "Automated the processing of student applications using Django, React, and AWS. The app supported AWS translate for multilingual support."
