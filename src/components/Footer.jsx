@@ -71,7 +71,7 @@ const Footer = () => {
 
         {/* Copyright */}
         <p className="text-[#ABB2BF] text-sm mt-8 text-center">
-          © Copyright 2025. Made by Jatin
+          © Copyright 2026. Made by Jatin
         </p>
       </div>
     </footer>

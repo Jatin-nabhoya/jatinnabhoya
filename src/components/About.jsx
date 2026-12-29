@@ -96,11 +96,9 @@ const About = () => {
       "BitsAndBytes (quantization)",
       "LLMs (Llama-3, Mistral, Phi-3)",
       "Prompt Engineering",
-      "RAGAS",
       "ROUGE-L",
       "AI Agents",
-      "LLM Orchestration",
-      "Ollama"
+      "LLM Orchestration"
     ],
     "👁️ Computer Vision": [
       "YOLOv7",
@@ -164,7 +162,7 @@ const About = () => {
             </p>
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-              My journey started in India, where I earned a B.Tech in Computer Engineering from RK University and led my team to become a <strong className="text-[#C778DD]">Smart India Hackathon 2022 Finalist</strong>,building an ML-powered document verification system that improved <span className="text-[#C778DD] font-semibold">fraud detection accuracy by 30%</span>.
+              My journey started in India, where I earned a B.Tech in Computer Engineering from RK University and led my team to become a <strong className="text-[#C778DD]">Smart India Hackathon 2022 Finalist</strong>, building a system that verifies scholarship documents automatically.
             </p>
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
@@ -190,7 +188,7 @@ const About = () => {
             </ul>
             <p className="relative pl-6">
               <span className="absolute left-0 top-2 w-2 h-2 bg-[#C778DD] rounded-full"></span>
-              I bring a blend of <span className="text-[#C778DD] font-semibold">statistical rigor, cloud/software engineering, and a user-first mindset</span> to every project. Goal: <strong className="text-[#C778DD]">build intelligent, scalable systems that don&apos;t just learn,they lead.</strong>
+              I bring a blend of <span className="text-[#C778DD] font-semibold">statistical rigor, cloud/software engineering, and a user-first mindset</span> to every project. Goal: <strong className="text-[#C778DD]">build intelligent, scalable systems that don&apos;t just learn, they lead.</strong>
             </p>
           </div>
         </div>

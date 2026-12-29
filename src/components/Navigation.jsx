@@ -50,7 +50,6 @@ const Navigation = ({ onClose }) => {
         <a href="#contact" className="nav-link text-xl" onClick={onClose}>
           <span className="hash-tag">#</span>contact
         </a>
-        <button className="nav-link text-xl">EN</button>
       </nav>
     </div>
   );

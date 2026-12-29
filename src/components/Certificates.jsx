@@ -60,8 +60,8 @@ const Certificates = () => {
     {
       title: "Machine Learning Specialization",
       issuer: "DeepLearning.AI",
-      issueDate: "Mar-2023",
-      credentialId: "8Y1LCFGYFUQN", // Placeholder if not in resume, otherwise use provided
+      issueDate: "Mar-2025",
+      credentialId: "8Y1LCFGYFUQN",
       skills: [
         "Logistic Regression",
         "Artificial Neural Networks",
@@ -70,13 +70,13 @@ const Certificates = () => {
         "Recommender Systems"
       ],
       image: "/images/Machine Learning Specialization.png",
-      verifyLink: "https://www.coursera.org/account/accomplishments/specialization/8Y1LCFGYFUQN" // Placeholder
+      verifyLink: "https://www.coursera.org/account/accomplishments/specialization/8Y1LCFGYFUQN"
     },
     {
       title: "Unsupervised Learning, Recommenders, Reinforcement Learning",
       issuer: "DeepLearning.AI",
-      issueDate: "Mar-2023",
-      credentialId: "TPO8335MMNKX", // Placeholder if not in resume, otherwise use provided
+      issueDate: "Mar-2025",
+      credentialId: "TPO8335MMNKX",
       skills: [
         "Artificial Intelligence and Machine Learning (AI/ML)",
         "Artificial Neural Networks",
@@ -85,7 +85,7 @@ const Certificates = () => {
         "Deep Learning"
       ],
       image: "/images/Unsupervised Learning, Recommenders, Reinforcement Learning.png",
-      verifyLink: "https://www.coursera.org/account/accomplishments/verify/TPO8335MMNKX" // Placeholder
+      verifyLink: "https://www.coursera.org/account/accomplishments/verify/TPO8335MMNKX"
     },
     {
       title: "CCNA: Introduction to Networks",
@@ -97,15 +97,13 @@ const Certificates = () => {
     {
       title: "NPTEL Python for Data Science",
       issuer: "NPTEL",
-      issueDate: "Mar-2023",
-      credentialId: "NPTEL22CS23S34140074", // Placeholder if not in resume
+      issueDate: "Feb-2022",
       skills: [
         "Microsoft Power BI",
         "Data Visualization",
         "Data Science"
       ],
-      image: "/images/NPTEL.jpeg",
-      verifyLink: "https://archive.nptel.ac.in/noc/Ecertificate/?q=NPTEL22CS32S34140074NPTEL2201045454"
+      image: "/images/NPTEL.jpeg"
     },
     
     {
@@ -116,23 +114,23 @@ const Certificates = () => {
       verifyLink: "https://www.linkedin.com/posts/jatin-nabhoya_sih2022-smartindiahackathon2022-pmabrmodiatsih-activity-6978567500753985537-ihYR?utm_source=share&utm_medium=member_desktop&rcm=ACoAADHp1jcBePk9Vfhbnw1HGRVWgLJGwHrbRHg"
     },
     {
-      title: "SQL (Intermediate) level",
+      title: "SQL (Intermediate)",
       issuer: "HackerRank",
-      issueDate: "Jun-2022",
+      issueDate: "Jul-2022",
       image: "/images/HR.png",
       verifyLink: "https://www.hackerrank.com/certificates/1bc6ebb718f4"
     },
     {
-      title: "Competitive Python",
+      title: "Python (Basic)",
       issuer: "HackerRank",
-      issueDate: "Jun-2022",
+      issueDate: "Jul-2022",
       image: "/images/python-hr.png",
       verifyLink: "https://www.hackerrank.com/certificates/68fe4c1f9d46"
     },
     {
       title: "Arch-A-thon",
-      issuer: "hackthon",
-      issueDate: "Mar-2021",
+      issuer: "Hackathon, RK University",
+      issueDate: "Mar-2022",
       image: "/images/arch-a-thon.jpeg",
       verifyLink: "https://www.linkedin.com/posts/jatin-nabhoya_arch-hackathon2022-experience-activity-6910931543679004672-dUpp?utm_source=share&utm_medium=member_desktop&rcm=ACoAADHp1jcBePk9Vfhbnw1HGRVWgLJGwHrbRHg"
     }

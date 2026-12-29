@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import PropTypes from 'prop-types';
 
-const ProjectCard = ({ title, description, tech, duration, image, sourceCode, liveDemo, paper }) => {
+const ProjectCard = ({ title, description, tech, duration, image, sourceCode, liveDemo, paper, report }) => {
   const [isExpanded, setIsExpanded] = useState(false);
 
   return (
@@ -80,6 +80,16 @@ const ProjectCard = ({ title, description, tech, duration, image, sourceCode, li
                 Read Paper <span className="ml-1">{'[pdf]'}</span>
               </a>
             )}
+            {report && (
+              <a
+                href={report}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="border border-[#C778DD] px-4 py-2 hover:bg-[#C778DD] hover:text-white transition-colors"
+              >
+                Read Report <span className="ml-1">{'[pdf]'}</span>
+              </a>
+            )}
           </div>
         </div>
       </div>
@@ -95,7 +105,8 @@ ProjectCard.propTypes = {
   image: PropTypes.string.isRequired,
   sourceCode: PropTypes.string,
   liveDemo: PropTypes.string,
-  paper: PropTypes.string
+  paper: PropTypes.string,
+  report: PropTypes.string
 };
 
 const Projects = () => {
@@ -114,10 +125,10 @@ const Projects = () => {
         "Qwen2.5-VL"
       ],
       description: [
-        "Built with a team. We fine-tuned and benchmarked 4 vision-language models (CLIP4Clip, GIT, BLIP-2, Qwen2.5-VL) for video captioning on the MSVD, MSR-VTT, and VATEX datasets.",
+        "Built with a team. We fine-tuned and benchmarked 4 vision-language models (CLIP4Clip, GIT, BLIP-2, Qwen2.5-VL) for video captioning on the MSVD dataset.",
         "Used QLoRA 4-bit fine-tuning to train the 3B-parameter Qwen2.5-VL on a single 16 GB T4 GPU under tight compute limits.",
-        "Designed SG-RQF, a retrieval-augmented Q-Former, and benchmarked it against all baselines on BLEU-4, METEOR, ROUGE-L, and CIDEr.",
-        "Confirmed that score differences between models were statistically significant using paired bootstrap and permutation tests."
+        "Designed SG-RQF, a retrieval-augmented Q-Former, and tested it on MSVD, MSR-VTT, and VATEX. It did not beat fine-tuned BLIP-2, the strongest model at 178.3 CIDEr.",
+        "Checked every improvement with paired bootstrap and permutation tests. Retrieval gave Qwen2.5-VL a significant gain: +13.8 CIDEr before fine-tuning and +5.9 after."
       ],
       image: "/images/video-captioning-cover.svg",
       sourceCode: "https://github.com/Jatin-nabhoya/Video_Caption_Generation",
@@ -149,8 +160,7 @@ const Projects = () => {
         "Systems: real-time streaming, race-condition-safe sync, and async task queues.",
         "Applied AI: an LLM-driven development and documentation pipeline."
       ],
-      image: "/images/keshav-cup.png",
-      sourceCode: "https://github.com/jshah85/tournament-management-system",
+      image: "/images/keshav-cup.webp",
       liveDemo: "https://tournament-management-system-beta.vercel.app/"
     },
     {
@@ -183,7 +193,7 @@ const Projects = () => {
       ],
       image: "/images/clinical-rag-cover.svg",
       sourceCode: "https://github.com/Jatin-nabhoya/clinical-rag-audit",
-      liveDemo: "https://github.com/Jatin-nabhoya/clinical-rag-audit/blob/main/docs/clinical_rag_paper.md"
+      paper: "https://github.com/Jatin-nabhoya/clinical-rag-audit/blob/main/docs/clinical_rag_paper.pdf"
     },
     {
       title: "Gym Equipment Detection with YOLOv7 — Fine-tuning a real-time object detector on a custom dataset",
@@ -208,7 +218,7 @@ const Projects = () => {
       ],
       image: "/images/yolov7-gym-cover.svg",
       sourceCode: "https://github.com/Jatin-nabhoya/YOLOv7_Gym_Equipment_Detection",
-      liveDemo: "https://github.com/Jatin-nabhoya/YOLOv7_Gym_Equipment_Detection/blob/main/docs/report.pdf"
+      report: "https://github.com/Jatin-nabhoya/YOLOv7_Gym_Equipment_Detection/blob/main/docs/report.pdf"
     },
     {
       title: "RidePulse | AWS-Based Data Engineering Pipeline (Medallion Architecture)",
@@ -232,9 +242,7 @@ const Projects = () => {
         "Automated the ETL stages with Airflow DAGs and AWS Glue jobs, using scheduled triggers, dependency management, and failure alerting so data moves bronze → silver → gold with zero manual handoffs, following CI/CD principles for data workflows.",
         "Delivered Power BI dashboards reporting pipeline throughput, demand behavior, and system performance for stakeholders."
       ],
-      image: "/images/ridepulse.jpeg",
-      sourceCode: "#",
-      liveDemo: "#"
+      image: "/images/ridepulse.jpeg"
 
     },
 
@@ -253,9 +261,7 @@ const Projects = () => {
         "Processed and refined patient, provider, and transactional data using Data Factory, Databricks, and Delta Lake, with integrated Azure Synapse for analytics and Power BI for visualization",
         "Implemented medallion architecture (bronze, silver, gold layers) to ensure layered data governance, scalable processing, and real-time monitoring via Azure Monitor and custom logging solutions"
       ],
-      image: "/images/healthcare-pipeline.png",
-      sourceCode: "#",
-      liveDemo: "#"
+      image: "/images/healthcare-pipeline.webp"
 
     },
     {
@@ -272,19 +278,17 @@ const Projects = () => {
         "Developed interactive dashboards in Power BI, helping users visualize genre popularity and content volume.",
         "Applied Machine Learning techniques to forecast future content trends based on past data."
       ],
-      image: "/images/netflix.png",
-      sourceCode: "https://github.com/Jatin-nabhoya/Netflix-Movie-TV-Show-data-Visualaztion",
-      liveDemo: "#"
+      image: "/images/netflix.webp",
+      sourceCode: "https://github.com/Jatin-nabhoya/Netflix-Movie-TV-Show-data-Visualaztion"
     },
     {
       title: "Scholarship Verification Automation (SIH 2022 Finalist)",
       duration: "apr-2022",
       tech: [
         "Python",
-        "TensorFlow",
-        "SQL",
-        "Scikit-learn",
-        "AWS (S3, Lambda, Translator)",
+        "MySQL",
+        "Tesseract OCR",
+        "AWS (S3, Translate)",
         "Django",
         "React.js"
       ],
@@ -300,9 +304,8 @@ const Projects = () => {
         "Automated scholarship status notifications via email service integration.",
         "Automated the processing of student applications using Django, React, and AWS. The app supported AWS translate for multilingual support."
       ],
-      image: "/images/sih.png",
-      sourceCode: "https://github.com/Jatin-nabhoya/VerifyScholar",
-      liveDemo: "https://scholarship-verification-demo.com"
+      image: "/images/sih.webp",
+      sourceCode: "https://github.com/Jatin-nabhoya/VerifyScholar"
     }
   ];
 

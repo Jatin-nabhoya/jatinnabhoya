@@ -53,11 +53,11 @@ const Blog = () => {
   const posts = [
     {
       title: "Cosine Similarity: The Secret Sauce of Recommendation Systems",
-      date: "Mar 15, 2024",
+      date: "Feb 25, 2025",
       description: "Dive deep into the mathematics and implementation of Cosine Similarity, a fundamental concept in recommendation systems and information retrieval. Learn how this powerful metric helps in finding similar items and making accurate recommendations.",
       tags: ["Machine Learning", "Data Science", "Python", "Recommendation Systems"],
       image: "/images/cosine-similarity.svg",
-      readTime: 7,
+      readTime: 6,
       link: "https://medium.com/@jvnabhoya/cosine-similarity-the-secret-sauce-of-recommendation-systems-a1b5a11c236f"
     },
     // You can add more blog posts here
